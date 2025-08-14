@@ -1,0 +1,7 @@
+project(zealot)
+
+file(GLOB_RECURSE ${PROJECT_NAME}_HEADERS *.hpp)
+file(GLOB_RECURSE ${PROJECT_NAME}_SOURCES *.cpp)
+
+add_library(${PROJECT_NAME} ${${PROJECT_NAME}_HEADERS} ${${PROJECT_NAME}_SOURCES})
+
